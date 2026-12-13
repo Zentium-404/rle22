@@ -1,1 +1,1 @@
-for(f of(s=require('fs')).readdirSync('/input'))s.writeFileSync(`/output/${f.slice(0,-2)}out`,(s.readFileSync('/input/'+f)+'').replace(/^.*\n|(.)\1*/g,(r,c)=>c?r.length+c:''))
+for(f of(s=require('fs')).readdirSync('/input'))s.writeFileSync('/output/'+f.slice(0,-2)+'out',(s.readFileSync('/input/'+f)+'').replace(/([A-Z])\1*/g,m=>m.length+m[0]))
